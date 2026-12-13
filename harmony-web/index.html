@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harmony Chapter System</title>
+  <meta name="description" content="Chapter contribution, expense, and attendance management system for the Harmony Chapter.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0a'/%3E%3Ctext x='32' y='42' font-size='28' font-weight='700' text-anchor='middle' fill='%23d4af37' font-family='sans-serif'%3E%CE%A4%CE%93%CE%A6%3C/text%3E%3C/svg%3E">
+  <script>
+    try { document.documentElement.setAttribute('data-theme', localStorage.getItem('harmony-theme') === 'light' ? 'light' : 'dark'); } catch (e) { document.documentElement.setAttribute('data-theme', 'dark'); }
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <script>window.tailwind = { config: { corePlugins: { preflight: false }, darkMode: ['selector', '[data-theme="dark"]'] } };</script>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+</head>
+<body>
+  <div id="app"><div class="loading" style="margin:auto"><div class="spinner"></div>Loading database...</div></div>
+  <div id="toast" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/sql.js@1.10.3/dist/sql-wasm.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html5-qrcode/2.3.8/html5-qrcode.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/vue@3.4.38/dist/vue.global.prod.js"></script>
+
+  <script src="js/ui.js"></script>
+  <script src="js/datepicker.js"></script>
+  <script src="js/dropdown.js"></script>
+  <script src="js/features.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/pages-core.js"></script>
+  <script src="js/pages-events.js"></script>
+  <script src="js/pages-money.js"></script>
+  <script src="js/pages-social.js"></script>
+  <script src="js/pages-reports.js"></script>
+  <script src="js/pages-vue.js"></script>
+  <script src="js/pages-extra.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
